@@ -35,9 +35,9 @@ Jupyter Notebook, GitHub, Git, Power BI, Google Cloud, AWS (EC2, S3, Lambda), VS
 ---
 
 ## 📫 Let’s Connect  
-🌐 [LinkedIn](https://www.linkedin.com/in/your-link/)  
+🌐 [LinkedIn](www.linkedin.com/in/harsheeta-khandelwal)  
 💻 [GitHub](https://github.com/harsheetasys)  
-📧 harsheetasys@gmail.com  
+📧 harsheetakhandelwal698@gmail.com  
 
 ---
 ⭐️ *Always learning, always building 🚀*
